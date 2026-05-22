@@ -1,0 +1,109 @@
+Available methods for connected devices
+========================================
+nil
+Found devices: 11
+nil
+=== top (monitor) ===
+  - getTextScale
+  - getTextColour
+  - getBackgroundColor
+  - setBackgroundColour
+  - getTextColor
+  - getCursorPos
+  - getPaletteColour
+  - getBackgroundColour
+  - isColor
+  - getCursorBlink
+  - setPaletteColor
+  - clearLine
+  - blit
+  - write
+  - setTextScale
+  - setBackgroundColor
+  - setTextColor
+  - scroll
+  - clear
+  - setCursorPos
+  - setCursorBlink
+  - getSize
+  - setPaletteColour
+  - setTextColour
+  - getPaletteColor
+  - isColour
+nil
+=== back (modem) ===
+  - callRemote
+  - getNameLocal
+  - transmit
+  - closeAll
+  - isOpen
+  - isWireless
+  - getMethodsRemote
+  - hasTypeRemote
+  - getNamesRemote
+  - close
+  - isPresentRemote
+  - open
+  - getTypeRemote
+nil
+=== Create_RotationSpeedController_2 (Create_RotationSpeedController) ===
+  - setTargetSpeed
+  - getTargetSpeed
+nil
+=== altitude_sensor_1 (altitude_sensor) ===
+  - getHeight
+  - getAirPressure
+nil
+=== Create_RotationSpeedController_1 (Create_RotationSpeedController) ===
+  - setTargetSpeed
+  - getTargetSpeed
+nil
+=== Create_RotationSpeedController_4 (Create_RotationSpeedController) ===
+  - setTargetSpeed
+  - getTargetSpeed
+nil
+=== Create_RotationSpeedController_3 (Create_RotationSpeedController) ===
+  - setTargetSpeed
+  - getTargetSpeed
+nil
+=== gimbal_sensor_0 (gimbal_sensor) ===
+  - getAngles
+nil
+=== create:fluid_tank_0 (create:fluid_tank) ===
+  - pullFluid
+  - tanks
+  - pushFluid
+nil
+=== monitor_0 (monitor) ===
+  - getTextScale
+  - getTextColour
+  - getBackgroundColor
+  - setBackgroundColour
+  - getTextColor
+  - getCursorPos
+  - getPaletteColour
+  - getBackgroundColour
+  - isColor
+  - getCursorBlink
+  - setPaletteColor
+  - clearLine
+  - blit
+  - write
+  - setTextScale
+  - setBackgroundColor
+  - setTextColor
+  - scroll
+  - clear
+  - setCursorPos
+  - setCursorBlink
+  - getSize
+  - setPaletteColour
+  - setTextColour
+  - getPaletteColor
+  - isColour
+nil
+=== left (create:fluid_tank) ===
+  - pullFluid
+  - tanks
+  - pushFluid
+nil
